@@ -15,4 +15,6 @@ An _approximation_ of the map is shown below.
 
 ![](http://i66.tinypic.com/dyp11f.png)
 
-There are 3 levels in the competition. On harder difficulty levels (lvl 2, lvl 3) the floor configuration can vary slightly. Also physical and sensor obstacles will be introduced! (Eg. blocked hallway, mirrors on walls, rugs)
+There are 3 levels in the competition. On harder difficulty levels (lvl 2, lvl 3) the floor configuration can vary slightly. Also, obstacles will be introduced! (Eg. blocked hallway, mirrors on walls, rugs)
+
+Don't forget to delete this line
