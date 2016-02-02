@@ -10,3 +10,7 @@ must start on a signal (a simulated fire alarm), explore
 a typical family home (the arena), locate a fire
 (a burning candle), extinguish it, and optionally return
 to its starting point.
+
+An _approximation _of the map is shown below.
+
+![](http://i66.tinypic.com/dyp11f.png)
