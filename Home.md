@@ -11,6 +11,8 @@ a typical family home (the arena), locate a fire
 (a burning candle), extinguish it, and optionally return
 to its starting point.
 
-An _approximation _of the map is shown below.
+An _approximation_ of the map is shown below.
 
 ![](http://i66.tinypic.com/dyp11f.png)
+
+There are 3 levels in the competition. On harder difficulty levels (lvl 2, lvl 3) the floor configuration can vary slightly. Also physical and sensor obstacles will be introduced! (Eg. blocked hallway, mirrors on walls, rugs)
