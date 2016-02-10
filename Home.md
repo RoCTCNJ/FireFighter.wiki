@@ -21,3 +21,4 @@ We're coding using Arduino on the Mega 2560 board.
 
 ![](http://i68.tinypic.com/2r2yc8l.png)
 
+You can upload a file to the Arduino.
