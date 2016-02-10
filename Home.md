@@ -19,4 +19,5 @@ There are 3 levels in the competition. On harder difficulty levels (lvl 2, lvl 3
 
 We're coding using Arduino on the Mega 2560 board.
 
-Don't forget to delete this line
+![](http://i68.tinypic.com/2r2yc8l.png)
+
