@@ -25,4 +25,4 @@ You can verify a file's syntax with the checkmark button (circled in red). To up
 
 ![](http://i66.tinypic.com/rhiptz.png)
 
-Arduino also serves as a circuit board. The general schematic requires connection of motors, sensors, and batteries.
+Arduino also serves as a circuit board. The general schematic requires connection of motors, sensors, and batteries. Wires can be connected to various pins including power, ground, digital, and analog.
