@@ -1,1 +1,0 @@
-Last updated October 2016
