@@ -1,7 +1,7 @@
 **IR Sensors (Sharp 2Y0A21)**
-
+Documentation: http://www.sharpsma.com/webfm_send/1208  
+***
 AKA Infrared Sensors. They run on 4.5-5.5 volts.  
-http://www.sharpsma.com/webfm_send/1208  
 From left to right, the three wires are:  
 -output (yellow/white)  
 -ground (black)  
@@ -12,11 +12,11 @@ HELP the IR sensors are outputing GIBERISH!! Are you using baud rate of 9600?
 **Flame Sensor**
 
 They run on 3-3.5v.
-MOTOR SHIELD Doc
 
-https://cdn.sparkfun.com/datasheets/Robotics/ComMotion-Manual.pdf
+**Motor Shield (ComMotion Motor Driver by Dagu)**
+Documentation: https://cdn.sparkfun.com/datasheets/Robotics/ComMotion-Manual.pdf
+***
 
-ComMotion Motor Driver by Dagu
 
 **How to Motor**
 
