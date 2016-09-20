@@ -1,16 +1,11 @@
 **IR Sensors (Sharp 2Y0A21)**
 
-AKA Infrared Sensors. They run on 4.5-5.5 volts.
-
-http://www.sharpsma.com/webfm_send/1208
-
-From left to right, the three wires are:
-
--output (yellow/white)
-
--ground (black)
-
--power (red)
+AKA Infrared Sensors. They run on 4.5-5.5 volts.  
+http://www.sharpsma.com/webfm_send/1208  
+From left to right, the three wires are:  
+-output (yellow/white)  
+-ground (black)  
+-power (red)  
 
 HELP the IR sensors are outputing GIBERISH!! Are you using baud rate of 9600?
 
