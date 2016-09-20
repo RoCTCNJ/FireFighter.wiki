@@ -6,16 +6,18 @@ From left to right, the three wires are:
 * ground (black)  
 * power (red)  
 HELP the IR sensors are outputing GIBERISH!! Are you using baud rate of 9600?  
+
 ***
 
 **Flame Sensor**
 They run on 3-3.5v.
+
 ***
 
 **Motor Shield (ComMotion Motor Driver by Dagu)**  
 Documentation: https://cdn.sparkfun.com/datasheets/Robotics/ComMotion-Manual.pdf
-***
 
+***
 
 **How to Motor**
 
