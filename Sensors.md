@@ -5,7 +5,7 @@ From left to right, the three wires are:
 * output (yellow/white)  
 * ground (black)  
 * power (red)  
-HELP the IR sensors are outputing GIBERISH!! Are you using baud rate of 9600?
+HELP the IR sensors are outputing GIBERISH!! Are you using baud rate of 9600?  
 ***
 
 **Flame Sensor**
