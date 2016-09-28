@@ -21,6 +21,12 @@ They run on 3-3.5v.
 
 ***
 
+**Motors**  
+**Documentation:** http://cdn.sparkfun.com/datasheets/Robotics/DG02S.pdf  
+They run on 3v.
+
+***
+
 **How to Motor**
 
 http://blog.hobbycomponents.com/?p=460
