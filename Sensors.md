@@ -1,5 +1,5 @@
 **IR Sensors (Sharp 2Y0A21)**  
-![](http://tinypic.com/r/2cf9rhy/9)
+![](http://i67.tinypic.com/2cf9rhy.png)
 **Documentation:** http://www.sharpsma.com/webfm_send/1208  
 AKA Infrared Sensors. They run on 4.5-5.5 volts.  
 From left to right, the three wires are:  
