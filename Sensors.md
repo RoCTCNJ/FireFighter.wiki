@@ -19,13 +19,14 @@ They run on 3-3.5v.
 ***
 
 **Motor Shield (ComMotion Motor Driver by Dagu)**  
-![](http://i63.tinypic.com/2445jlu.png)  
+![](http://i66.tinypic.com/w1wav9.png)  
 **Documentation:** https://cdn.sparkfun.com/datasheets/Robotics/ComMotion-Manual.pdf  
 Attach directly onto Arduino board.  
 
 ***
 
 **Motors**  
+![](http://i64.tinypic.com/f1xoxl.png)  
 **Documentation:** http://cdn.sparkfun.com/datasheets/Robotics/DG02S.pdf  
 They run on 3v.
 
