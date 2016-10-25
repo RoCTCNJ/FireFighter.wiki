@@ -19,7 +19,9 @@ They run on 3-3.5v.
 ***
 
 **Motor Shield (ComMotion Motor Driver by Dagu)**  
-**Documentation:** https://cdn.sparkfun.com/datasheets/Robotics/ComMotion-Manual.pdf
+![](http://i63.tinypic.com/2445jlu.png)  
+**Documentation:** https://cdn.sparkfun.com/datasheets/Robotics/ComMotion-Manual.pdf  
+Attach directly onto Arduino board.  
 
 ***
 
