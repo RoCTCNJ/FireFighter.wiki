@@ -26,7 +26,7 @@ Attach directly onto Arduino board.
 ***
 
 **Motors**  
-![](http://i64.tinypic.com/f1xoxl.png)  
+![](http://i63.tinypic.com/2iqld8p.png)  
 **Documentation:** http://cdn.sparkfun.com/datasheets/Robotics/DG02S.pdf  
 They run on 3v.
 
