@@ -1,6 +1,7 @@
 **IR Sensors (Sharp 2Y0A21)**  
 ![](http://i67.tinypic.com/2cf9rhy.png)  
-**Documentation:** http://www.sharpsma.com/webfm_send/1208  
+**Documentation:** [Click here](http://www.sharpsma.com/webfm_send/1208)
+
 AKA Infrared Sensors. They run on 4.5-5.5 volts.  
 From left to right, the three wires are:  
 * output (yellow/white)  
@@ -19,18 +20,19 @@ They run on 3-3.5v.
 ***
 
 **Gyroscope (SMAKN® L3G4200D)**
-*Triple Axis Gyro Angular Velocity Sensor Module For Arduino MWC A097*
-![](http://www.sainsmart.com/media/wysiwyg/20-011-921.jpg)
-**Documentation**
-http://www.sainsmart.com/arduino/arduino-sensors/motion/sainsmart-l3g4200d-triple-axis-digital-output-gyro-sensor-breakout-pcb-for-fpv-robots-rc.html
 
-***
+*Triple Axis Gyro Angular Velocity Sensor Module For Arduino MWC A097*
+
+![](http://imgur.com/IKLgvI2.jpg)
+
+**Documentation:**
+[Click here](http://www.sainsmart.com/arduino/arduino-sensors/motion/sainsmart-l3g4200d-triple-axis-digital-output-gyro-sensor-breakout-pcb-for-fpv-robots-rc.html)
 
 ***
 
 **Motor Driver (DFRobot L298N)**  
 ![](http://i64.tinypic.com/29xt99h.png)  
-**Documentation:** https://www.dfrobot.com/wiki/index.php/MD1.3_2A_Dual_Motor_Controller_SKU_DRI0002   
+**Documentation:** [Click here](https://www.dfrobot.com/wiki/index.php/MD1.3_2A_Dual_Motor_Controller_SKU_DRI0002)   
 They run on 5v.  
 
 **Motor Driver (L9110)**  
@@ -42,22 +44,22 @@ They run on 3v.
 
 **Motor Shield (ComMotion Motor Driver by Dagu)**  
 ![](http://i66.tinypic.com/w1wav9.png)  
-**Documentation:** https://cdn.sparkfun.com/datasheets/Robotics/ComMotion-Manual.pdf  
+**Documentation:** [Click here](https://cdn.sparkfun.com/datasheets/Robotics/ComMotion-Manual.pdf)  
 Attach directly onto Arduino board.  
 
 ***
 
 **Motors**  
 ![](http://i63.tinypic.com/2iqld8p.png)  
-**Documentation:** http://cdn.sparkfun.com/datasheets/Robotics/DG02S.pdf  
+**Documentation:** [Click here](http://cdn.sparkfun.com/datasheets/Robotics/DG02S.pdf)  
 They run on 3v.
 
 ***
 
 **How to Motor**
 
-http://blog.hobbycomponents.com/?p=460
+- [Control A DC Or Stepper Motor From A Potentiometer](http://blog.hobbycomponents.com/?p=460)
 
-https://filderbaer.wordpress.com/2014/10/15/building-an-arduino-bluetooth-robot-car-part-2-controlling-dc-motors/
+- [Controlling DC Motors](https://filderbaer.wordpress.com/2014/10/15/building-an-arduino-bluetooth-robot-car-part-2-controlling-dc-motors/)
 
-http://hobbycomponents.com/modules/264-l9110s-dc-stepper-motor-driver-h-bridge
+- [Example dual channel H-bridge motor driver module](http://hobbycomponents.com/modules/264-l9110s-dc-stepper-motor-driver-h-bridge)
