@@ -2,7 +2,7 @@ We're coding using Arduino on the Mega 2560 board.
 
 ![](http://i68.tinypic.com/2r2yc8l.png)
 
-You can download the Arduino IDE or access the web editor [here](https://www.arduino.cc/en/Main/Software)!  
+**You can download the Arduino IDE or access the web editor [here](https://www.arduino.cc/en/Main/Software)!  **
 
 If you have Arduino already, open up a new sketch and try out an example code.  
 Be sure to specify board and port.  
