@@ -54,8 +54,6 @@ Attach directly onto Arduino board.
 **Documentation:** [Click here](http://cdn.sparkfun.com/datasheets/Robotics/DG02S.pdf)  
 They run on 3v.
 
-***
-
 **How to Motor**
 
 - [Control A DC Or Stepper Motor From A Potentiometer](http://blog.hobbycomponents.com/?p=460)
@@ -63,3 +61,23 @@ They run on 3v.
 - [Controlling DC Motors](https://filderbaer.wordpress.com/2014/10/15/building-an-arduino-bluetooth-robot-car-part-2-controlling-dc-motors/)
 
 - [Example dual channel H-bridge motor driver module](http://hobbycomponents.com/modules/264-l9110s-dc-stepper-motor-driver-h-bridge)
+
+***
+
+**NiMH Rechargeable Batteries**
+
+*9.6V 2000mAh Nunchuck NiMH (Nickel Metal Hydride) Battery Pack*
+
+![3b8d966c277640e1af6a7119fa2205f7](https://images-na.ssl-images-amazon.com/images/I/41pRkG4xBzL.jpg)
+
+**Documentation:** [Click here](http://www.tenergy.com/11419) 
+
+*Getting Started*
+
+1. Charge the battery. 
+
+2. Connect the battery to some special connector. 
+
+3. Then connect to other connector.
+
+4. Then solder it to 7805 +5 Voltage Regulator. (Or use the board to connect to it.)
