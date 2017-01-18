@@ -1,7 +1,7 @@
 **Wiki**
 
-* [Home](https://github.com/RoCTCNJ/FireFighter/wiki)
+1. [Home](https://github.com/RoCTCNJ/FireFighter/wiki)
 
-* [Getting Started with Arduino](https://github.com/RoCTCNJ/FireFighter/wiki/Getting-Started)
+2. [Getting Started with Arduino](https://github.com/RoCTCNJ/FireFighter/wiki/Getting-Started)
 
-* [Sensors & Documentation](https://github.com/RoCTCNJ/FireFighter/wiki/Sensors-&-Documentation)
+3. [Sensors & Documentation](https://github.com/RoCTCNJ/FireFighter/wiki/Sensors-&-Documentation)
