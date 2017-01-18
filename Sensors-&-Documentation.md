@@ -18,6 +18,16 @@ They run on 3-3.5v.
 
 ***
 
+**Gyroscope (SMAKN® L3G4200D)**
+*Triple Axis Gyro Angular Velocity Sensor Module For Arduino MWC A097*
+![](http://www.sainsmart.com/media/wysiwyg/20-011-921.jpg)
+**Documentation**
+http://www.sainsmart.com/arduino/arduino-sensors/motion/sainsmart-l3g4200d-triple-axis-digital-output-gyro-sensor-breakout-pcb-for-fpv-robots-rc.html
+
+***
+
+***
+
 **Motor Driver (DFRobot L298N)**  
 ![](http://i64.tinypic.com/29xt99h.png)  
 **Documentation:** https://www.dfrobot.com/wiki/index.php/MD1.3_2A_Dual_Motor_Controller_SKU_DRI0002   
