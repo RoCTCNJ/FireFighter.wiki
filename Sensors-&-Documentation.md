@@ -23,7 +23,7 @@ They run on 3-3.5v.
 
 *Triple Axis Gyro Angular Velocity Sensor Module For Arduino MWC A097*
 
-![](http://imgur.com/IKLgvI2.jpg)
+![](http://imgur.com/cfo502U.jpg)
 
 **Documentation:**
 [Click here](http://www.st.com/content/ccc/resource/technical/document/datasheet/04/46/d6/00/be/d9/46/ae/CD00265057.pdf/files/CD00265057.pdf/jcr:content/translations/en.CD00265057.pdf)
