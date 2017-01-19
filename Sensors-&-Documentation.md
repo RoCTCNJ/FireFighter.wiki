@@ -26,7 +26,7 @@ They run on 3-3.5v.
 ![](http://imgur.com/IKLgvI2.jpg)
 
 **Documentation:**
-[Click here](http://www.sainsmart.com/arduino/arduino-sensors/motion/sainsmart-l3g4200d-triple-axis-digital-output-gyro-sensor-breakout-pcb-for-fpv-robots-rc.html)
+[Click here](http://www.st.com/content/ccc/resource/technical/document/datasheet/04/46/d6/00/be/d9/46/ae/CD00265057.pdf/files/CD00265057.pdf/jcr:content/translations/en.CD00265057.pdf)
 
 ***
 
