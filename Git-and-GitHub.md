@@ -6,3 +6,4 @@ Follow this tutorial to learn the Git workflow. This will be useful when you beg
 If you're looking for a comprehensive GUI as an alternative to the command line, try downloading Sourcetree and following along with Ry's Tutorial.
 
 [Sourcetree Homepage](https://www.sourcetreeapp.com/)
+![Sourcetree window](http://i.imgur.com/tsiZqcM.png)
