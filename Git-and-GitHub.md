@@ -8,5 +8,7 @@ If you're looking for a comprehensive GUI as an alternative to the command line,
 [Sourcetree Homepage](https://www.sourcetreeapp.com/)
 ![Sourcetree window](http://i.imgur.com/tsiZqcM.png)
 
+
 GitHub Desktop is another GUI option.
+
 [GitHub Desktop Download](https://desktop.github.com/)
