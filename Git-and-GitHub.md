@@ -1,4 +1,4 @@
-Follow this tutorial to learn the Git workflow. This will be useful when you begin to make pull requests to the FireFighter repository!
+Follow the tutorial below to learn the Git workflow. This guide will be useful when you begin to make pull requests to the FireFighter repository!
 
 [Ry's Git Tutorial PDF](https://drive.google.com/file/d/0B--dJOli6pDaUlI1MFhCTDZNTk0/view?usp=sharing)
 
