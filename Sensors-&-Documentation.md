@@ -42,11 +42,10 @@ They run on 5v.
 **Motor Driver (L9110)**  
 
 **Drok Motor Driver L298N**
+
 ![](https://i.imgur.com/eJ18jvm.png)
-**Documentation:**[Click here](https://tronixlabs.com.au/news/tutorial-l298n-dual-motor-controller-module-2a-and-arduino)
-   
-**Documentation:**    
-They run on 3v.
+
+**Documentation:** [Click here](https://tronixlabs.com.au/news/tutorial-l298n-dual-motor-controller-module-2a-and-arduino)
   
 ***
 
