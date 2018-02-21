@@ -27,7 +27,7 @@ They run on 3-3.5v.
 ![](http://imgur.com/WtGq4S8.jpg)
 
 **Documentation:**
-[Click here](http://www.st.com/content/ccc/resource/technical/document/datasheet/04/46/d6/00/be/d9/46/ae/CD00265057.pdf/files/CD00265057.pdf/jcr:content/translations/en.CD00265057.pdf)
+[Click here](http://www.st.com/content/ccc/resource/technical/document/datasheet/04/46/d6/00/be/d9/46/ae/CD00265057.pdf/files/CD00265057.pdf/jcr:content/translations/en.CD00265057.pdf) This link is broken
 
 *Getting Started*
 - [Interfacing Gyros with Arduino](http://playground.arduino.cc/Main/Gyro)
