@@ -28,7 +28,9 @@ They run on 3-3.5v.
 
 **Documentation:**
 [Click here!](https://www.mouser.com/ProductDetail/STMicroelectronics/L3G4200D?qs=Mmr5WwCtLzN7Jc5xVj4UAQ%3D%3D)
+
 [More documentation](http://www.rowleydownload.co.uk/arm/packages/libraries/libdevice/html/index.htm?http://www.rowleydownload.co.uk/arm/packages/libraries/libdevice/html/l3g4200d_h.htm)
+
 *Getting Started*
 - [Interfacing Gyros with Arduino](http://playground.arduino.cc/Main/Gyro)
 
