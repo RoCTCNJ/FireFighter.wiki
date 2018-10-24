@@ -1,3 +1,5 @@
+![](https://imgur.com/038yKrT.png)
+
 Welcome to the FireFighter wiki!
 
 This year's (2017) Trinity College Firefighting Robot Contest Rules can be found [here](https://www.dropbox.com/sh/ut508ou1qarb5xe/AADVfi83f3LxAGFKFuoH-kjaa?dl=0&preview=TCFFHRC2017RulesV1.0.pdf)!
@@ -14,8 +16,6 @@ to its starting point.
 An _approximation_ of the map is shown below.
 
 ![](http://i66.tinypic.com/dyp11f.png)
-
-![](https://imgur.com/038yKrT.png)
 
 There are 3 levels in the competition. On harder difficulty levels (lvl 2, lvl 3) the floor configuration can vary slightly. Also, obstacles will be introduced! (Eg. blocked hallway, mirrors on walls, rugs)
 
