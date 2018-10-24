@@ -1,4 +1,4 @@
-![](https://imgur.com/038yKrT.img)
+![](https://imgur.com/a/bwhM9I0)
 
 Welcome to the FireFighter wiki!
 
