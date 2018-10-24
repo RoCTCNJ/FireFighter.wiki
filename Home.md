@@ -1,3 +1,5 @@
+![](https://imgur.com/038yKrT.img)
+
 Welcome to the FireFighter wiki!
 
 This year's (2017) Trinity College Firefighting Robot Contest Rules can be found [here](https://www.dropbox.com/sh/ut508ou1qarb5xe/AADVfi83f3LxAGFKFuoH-kjaa?dl=0&preview=TCFFHRC2017RulesV1.0.pdf)!
